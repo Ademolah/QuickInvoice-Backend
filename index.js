@@ -88,7 +88,7 @@ const io = new Server(server, {
   cors: {
     origin: ["https://www.quickinvoiceng.com",
       "https://quickinvoiceng.com",
-      "http://localhost:3000",
+      //"http://localhost:3000",
     ],
     methods: ["GET", "POST"]
   }
